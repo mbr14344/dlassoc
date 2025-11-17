@@ -1,0 +1,27 @@
+{
+  "id": "d8e456b2-e217-4346-ba93-3717e47141ec",
+  "name": "DLAssoc",
+  "publisher": "DLAssoc",
+  "version": "1.0.1.1",
+  "brief": "",
+  "description": "Customizations for A&R Optical",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "26.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [{ "from": 50100, "to": 50999 }],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "15.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}

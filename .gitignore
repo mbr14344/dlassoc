@@ -1,0 +1,8 @@
+.alpackages/
+.snapshots/
+bin/
+obj/
+
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
